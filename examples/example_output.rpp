@@ -1,0 +1,44 @@
+<REAPER_PROJECT 0.1 "6.11/x64" 1591355987
+  <TRACK
+   NAME "Data Knot Output Example"
+     <ITEM
+      POSITION  0.000000
+      NAME sample_1
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "example_audio.wav"
+      >
+     >
+     <ITEM
+      POSITION  0.750000
+      NAME sample_2
+      LENGTH 0.350000
+      SOFFS 0.100000
+      VOLPAN 0.800000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.200000 0 0 -1
+      <SOURCE WAVE
+        FILE "example_audio.wav"
+      >
+     >
+     <ITEM
+      POSITION  1.500000
+      NAME sample_3
+      LENGTH 0.400000
+      SOFFS 0.200000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 0.900000 0 0 -1
+      <SOURCE WAVE
+        FILE "example_audio.wav"
+      >
+     >
+  >
+>

@@ -1,0 +1,189 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║           DATA KNOT TO REAPER RPP EXPORT TOOLKIT              ║
+║                                                               ║
+║                        START HERE                             ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+WELCOME!
+
+This folder contains everything you need to export Data Knot
+corpus matching performances to REAPER project files.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+WHAT TO READ:
+
+  New users:
+  ► Open: QUICK_START.txt (5-minute guide)
+
+  Everyone:
+  ► Read: README.md (complete documentation)
+
+  Reference:
+  ► See: FOLDER_STRUCTURE.txt (file layout)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+>> QUICK TEST (2 MINUTES):
+
+  1. Open Max/MSP
+
+  2. Open this file:
+     max_patches/DataKnot_RPP_Export.maxpat
+
+  3. Follow the instructions in the patch
+
+  4. Your first RPP file will be in:
+     output/export.rpp
+
+  5. Open it in REAPER - done!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+[*] THIS FOLDER IS 100% PORTABLE!
+
+  • All paths are relative
+  • Move it anywhere - still works
+  • Share with others - works for them too
+  • No setup needed
+
+  You can:
+  ✓ Move this folder to your Desktop
+  ✓ Move it to Dropbox
+  ✓ Copy it to another computer
+  ✓ Zip it and email it
+  ✓ Put it in version control
+
+  Everything will still work!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+WHAT'S INSIDE:
+
+  javascript/
+    rpp_writer.js              The core export engine
+
+  max_patches/
+    DataKnot_RPP_Export.maxpat The main working patch
+
+  examples/
+    example_output.rpp         A sample RPP file
+
+  output/
+    [empty]                    Your exports go here
+
+  Documentation:
+    README.md                  Complete guide
+    QUICK_START.txt            Fast intro
+    FOLDER_STRUCTURE.txt       File layout
+    _START_HERE.txt            This file
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+WHAT THIS DOES:
+
+  When you play audio through Data Knot's corpus matching:
+
+  1. Audio → Analyzed for features
+  2. Closest corpus samples → Found and triggered
+  3. Performance → Recorded with exact timing
+
+  This toolkit captures step 3 and exports it as a
+  REAPER project file where each triggered sample becomes
+  a fully-editable audio item.
+
+  You get:
+  ✓ Exact timing (when)
+  ✓ Sample selection (what)
+  ✓ Position in file (where)
+  ✓ Duration (how long)
+  ✓ Volume (how loud)
+  ✓ Playback rate (speed/pitch)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+REQUIREMENTS:
+
+  ✓ Max/MSP 8.6.5 or higher
+  ✓ Data Knot package installed
+  ✓ FluCoMa v1.0.9+ installed
+  ✓ REAPER (for opening exported files)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+DATA KNOT LOCATION:
+
+  Package:
+  ~/Documents/Max 9/Packages/Data Knot/
+
+  Corpora (for testing):
+  Data Knot/misc/*.json
+
+  Audio Examples:
+  Data Knot/media/Musical Examples/*.wav
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+WORKFLOW:
+
+  Perform → Record → Export → Edit in REAPER
+
+  1. Set up your Data Knot patch
+  2. Load a corpus
+  3. Start recording
+  4. Play/perform/improvise
+  5. Stop recording
+  6. Export RPP file
+  7. Open in REAPER
+  8. Edit, mix, master!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+NEED HELP?
+
+  1. Check QUICK_START.txt for basic walkthrough
+  2. Read README.md for detailed instructions
+  3. See FAQ section in README.md
+  4. Check Data Knot Discord: https://discord.gg/Vy2zuKQkqN
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+READY TO START?
+
+  ► Open: QUICK_START.txt
+
+  Or jump right in:
+  ► Open: max_patches/DataKnot_RPP_Export.maxpat
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+Version 1.0 - January 2025
+Based on AudioGuide by Ben Hackbarth
+For Data Knot by Rodrigo Constanzo
+
+═══════════════════════════════════════════════════════════════

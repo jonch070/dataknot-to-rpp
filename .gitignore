@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Max/MSP temp files
+*.maxpresets
+*-freezedata
+
+# Output files (user-generated)
+output/*.rpp
+output/*.RPP
+!output/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.log
+*.tmp
+
+# Claude Code
+.claude/

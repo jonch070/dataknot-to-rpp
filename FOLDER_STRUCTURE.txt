@@ -1,0 +1,55 @@
+Dataknot to RPP/
+|
++-- README.md                              (Complete documentation - READ THIS!)
++-- QUICK_START.txt                        (5-minute guide)
++-- FOLDER_STRUCTURE.txt                   (This file)
++-- DEVELOPMENT.md                         (Technical guide for contributors)
++-- _START_HERE.txt                        (Welcome document)
++-- .gitignore                             (Git ignore rules)
+|
++-- javascript/                            (JavaScript code - CANONICAL SOURCE)
+|   +-- rpp_writer.js                      Core RPP export engine (single-track)
+|   +-- rpp_writer_multitrack.js           Multi-track version
+|
++-- max_patches/                           (Max/MSP patches)
+|   +-- DataKnot_RPP_Export_v3.maxpat      SINGLE-TRACK version (recommended)
+|   +-- DataKnot_RPP_Export_v3_MULTITRACK.maxpat  MULTI-TRACK version
+|   +-- rpp_writer.js                      Working copy of JS (for Max)
+|   +-- rpp_writer_multitrack.js           Working copy of multitrack JS
+|
++-- examples/                              (Example files)
+|   +-- example_output.rpp                 Sample RPP file (test in REAPER)
+|
++-- output/                                (Your RPP exports)
+|   +-- .gitkeep                           (Keeps folder in git)
+|   +-- [your exports will appear here]   <- export.rpp, etc.
+|
++-- archive/                               (Deprecated patches for reference)
+    +-- DataKnot_RPP_Export.maxpat         Original template
+    +-- DataKnot_RPP_Export 02.maxpat      Previous iteration
+
+
+===============================================================
+
+KEY FEATURES:
+
+  * All paths are RELATIVE
+  * Folder is 100% PORTABLE
+  * Move anywhere, still works
+  * Zip and share, works for others
+  * No hardcoded user paths
+
+===============================================================
+
+HOW TO USE:
+
+  Single-track mode (all events on one track):
+    Open: max_patches/DataKnot_RPP_Export_v3.maxpat
+
+  Multi-track mode (each event on its own track):
+    Open: max_patches/DataKnot_RPP_Export_v3_MULTITRACK.maxpat
+
+  See: QUICK_START.txt for 5-minute guide
+  Read: README.md for full details
+
+===============================================================

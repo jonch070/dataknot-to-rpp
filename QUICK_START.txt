@@ -1,0 +1,117 @@
+═══════════════════════════════════════════════════════════════
+    DATA KNOT TO REAPER RPP EXPORT - QUICK START GUIDE
+═══════════════════════════════════════════════════════════════
+
+WHAT YOU HAVE:
+  • javascript/rpp_writer.js - Core export engine
+  • max_patches/DataKnot_RPP_Export.maxpat - Working patch
+  • examples/example_output.rpp - Example RPP file
+  • output/ - Your exports go here
+  • README.md - Complete documentation
+
+───────────────────────────────────────────────────────────────
+
+>> 5-MINUTE TEST:
+
+  1. Open Max patch:
+     max_patches/DataKnot_RPP_Export.maxpat
+
+  2. Load a corpus:
+     Click "read" → Navigate to Data Knot/misc/
+     Load any corpus .json file
+
+  3. Start recording:
+     Toggle ON (should light up)
+
+  4. Play some sounds:
+     Make noise into mic, or trigger drum samples
+
+  5. Stop recording:
+     Toggle OFF
+
+  6. Export:
+     Click BIG GREEN BUTTON
+
+  7. Open in REAPER:
+     File → Open Project → output/export.rpp
+
+  DONE! ✓
+
+───────────────────────────────────────────────────────────────
+
+IMPORTANT LOCATIONS:
+
+  Data Knot Package:
+  ~/Documents/Max 9/Packages/Data Knot/
+
+  Corpora:
+  Data Knot/misc/*.json
+
+  Audio Examples:
+  Data Knot/media/Musical Examples/*.wav
+
+───────────────────────────────────────────────────────────────
+
+KEY MESSAGES (send to rpp_writer.js):
+
+  record 1          Start recording
+  record 0          Stop recording
+  clear             Clear all events
+  dump              Print events to console
+  write PATH        Export RPP file
+
+───────────────────────────────────────────────────────────────
+
+COMMON TASKS:
+
+  Change output filename:
+  Edit message: write ../output/YOUR_NAME.rpp
+
+  Use different corpus:
+  Click "read" → Load different .json
+
+  Multiple takes:
+  Record → Export → Clear → Repeat
+
+  Debug:
+  Click "dump" to see recorded events
+
+───────────────────────────────────────────────────────────────
+
+TROUBLESHOOTING:
+
+  "No events to write!"
+  → Make sure recording toggle is ON
+  → Play some audio to trigger samples
+
+  "No audio"
+  → Turn on speaker (ezdac~) and mic (ezadc~)
+  → Check corpus is loaded
+
+  "RPP won't open"
+  → Try the example: examples/example_output.rpp
+  → Check file exists in output/ folder
+
+  "REAPER can't find audio"
+  → Audio files must exist at the paths in RPP
+  → Check Data Knot corpus files are there
+
+───────────────────────────────────────────────────────────────
+
+[*] THIS FOLDER IS PORTABLE!
+
+  All paths are relative - move anywhere:
+  • Copy entire folder
+  • Open patch
+  • Everything works!
+
+  Share with others:
+  • Zip the folder
+  • Send it
+  • They unzip and it works!
+
+───────────────────────────────────────────────────────────────
+
+FULL DOCS: See README.md
+
+═══════════════════════════════════════════════════════════════
