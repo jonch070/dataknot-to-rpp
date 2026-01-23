@@ -114,10 +114,11 @@ function addevent() {
     var sampleNum = parseInt(a[1]) || 0;
     var bufferName = a[2] ? a[2].toString() : "";
 
+
     // Construct filepath from sample number
-    // Default pattern: WuhanChina-0001.wav through WuhanChina-0128.wav (corpus_china.json)
+    // Default pattern: WuhanChina-0000.wav through WuhanChina-0127.wav (corpus_china.json)
     // Users should set corpuspath before recording to match their corpus location
-    var paddedNum = ("0000" + (sampleNum + 1)).slice(-4);  // Pad to 4 digits, samples are 1-indexed
+    var paddedNum = ("0000" + sampleNum).slice(-4);  // Pad to 4 digits, samples are 0-indexed
     var filename = "WuhanChina-" + paddedNum + ".wav";
 
     // Use user-specified corpusPath, or warn if not set
@@ -125,6 +126,53 @@ function addevent() {
     if (!basePath) {
         post("rpp_writer: WARNING - No corpus path set! Use 'corpuspath /path/to/corpus/' before recording.\n");
         basePath = "CORPUS_PATH_NOT_SET/";
+    }
+    // Ensure basePath ends with a slash to avoid filename concatenation issues
+    if (basePath.charAt(basePath.length - 1) !== "/") {
+        basePath = basePath + "/";
+    }
+    var fullPath = basePath + filename;
+
+    var evt = {
+        time: cumulativeTime,  // Absolute position on timeline
+        sample_num: sampleNum,
+        start: 0.0,           // We don't have SOFFS data from dk.corpusmatch
+        length: 2.0,           // 2 seconds - user can extend or disable loop source
+        volume: 1.0,          // Default volume
+        playrate: 1.0,        // Default playback rate
+        filepath: fullPath    // Constructed full path
+    };
+
+    events.push(evt);
+    post("rpp_writer: Event recorded [" + events.length + "]: time=" + evt.time.toFixed(3) + "s (+" + intervalInSeconds.toFixed(3) + "s), sample=" + evt.sample_num + "\n");
+    outlet(0, "event_added", events.length);
+}
+
+    var a = arrayfromargs(arguments);
+
+    // Timer gives us interval since last event in milliseconds
+    // We need to accumulate to get absolute timeline position
+    var intervalInSeconds = parseFloat(a[0]) / 1000.0;
+    cumulativeTime += intervalInSeconds;
+
+    var sampleNum = parseInt(a[1]) || 0;
+    var bufferName = a[2] ? a[2].toString() : "";
+
+    // Construct filepath from sample number
+    // Default pattern: WuhanChina-0001.wav through WuhanChina-0128.wav (corpus_china.json)
+    // Users should set corpuspath before recording to match their corpus location
+    var paddedNum = ("0000" + sampleNum).slice(-4);  // Pad to 4 digits, samples are 0-indexed
+    var filename = "WuhanChina-" + paddedNum + ".wav";
+
+    // Use user-specified corpusPath, or warn if not set
+    var basePath = corpusPath;
+    if (!basePath) {
+        post("rpp_writer: WARNING - No corpus path set! Use 'corpuspath /path/to/corpus/' before recording.\n");
+        basePath = "CORPUS_PATH_NOT_SET/";
+    }
+    // Ensure basePath ends with a slash to avoid filename concatenation issues
+    if (basePath.charAt(basePath.length - 1) !== "/") {
+        basePath = basePath + "/";
     }
     var fullPath = basePath + filename;
 
@@ -247,6 +295,7 @@ function write(filepath) {
             f.writestring("      FADEIN 1 0.000100 0.0\n");
             f.writestring("      FADEOUT 1 0.000100 0.0\n");
             f.writestring("      PLAYRATE " + e.playrate.toFixed(6) + " 0 0 -1\n");
+            f.writestring("      LOOP 0 0\n");  // Disable looping by default
             f.writestring("      <SOURCE WAVE\n");
             f.writestring('        FILE "' + e.filepath + '"\n');
             f.writestring("      >\n");
@@ -295,4 +344,4 @@ function dump() {
     }
 }
 
-post("rpp_writer.js loaded\n");
+post("rpp_writer.js loaded - FIXED: Removed +1 to fix off-by-one error\n");

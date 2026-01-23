@@ -38,6 +38,76 @@ function msg_float(v) {
 }
 
 /**
+ * Handle bang messages (ignored but prevents error)
+ */
+function bang() {
+    post("rpp_writer_multitrack: bang received (ignored)\n");
+}
+
+/**
+ * Direct handler for dk.corpusmatch output
+ * Usage: match <sample_index> <buffer_name>
+ * This takes the raw output from dk.corpusmatch and records it with timing from internal clock
+ */
+var lastMatchTime = 0;
+function match() {
+    if (!isRecording) {
+        post("rpp_writer_multitrack: Not recording. Send 'record 1' first.\n");
+        return;
+    }
+
+    var a = arrayfromargs(arguments);
+
+    // Debug: show what we received
+    post("rpp_writer_multitrack: match received " + a.length + " args: " + a.join(", ") + "\n");
+
+    if (a.length < 1) {
+        post("rpp_writer_multitrack: match requires at least sample_index\n");
+        return;
+    }
+
+    var sampleNum = parseInt(a[0]);
+    if (isNaN(sampleNum)) {
+        post("rpp_writer_multitrack: ERROR - sample_index is not a number: " + a[0] + "\n");
+        return;
+    }
+
+    var bufferName = a[1] ? a[1].toString() : "";
+
+    // Calculate time since recording started
+    var currentTime = new Date().getTime();
+    var timeSinceStart = (currentTime - startTime) / 1000.0;  // Convert to seconds
+
+    // Construct filepath from sample number
+    var paddedNum = ("0000" + (sampleNum + 1)).slice(-4);
+    var filename = "WuhanChina-" + paddedNum + ".wav";
+
+    var basePath = corpusPath;
+    if (!basePath) {
+        post("rpp_writer_multitrack: WARNING - No corpus path set!\n");
+        basePath = "CORPUS_PATH_NOT_SET/";
+    }
+    if (basePath.charAt(basePath.length - 1) !== "/") {
+        basePath = basePath + "/";
+    }
+    var fullPath = basePath + filename;
+
+    var evt = {
+        time: timeSinceStart,
+        sample_num: sampleNum,
+        start: 0.0,
+        length: 0.5,
+        volume: 1.0,
+        playrate: 1.0,
+        filepath: fullPath
+    };
+
+    events.push(evt);
+    post("rpp_writer_multitrack: Event [" + events.length + "]: time=" + evt.time.toFixed(3) + "s, sample=" + sampleNum + " -> " + filename + "\n");
+    outlet(0, "event_added", events.length);
+}
+
+/**
  * Start/stop recording
  * Usage: record 1 (start) or record 0 (stop)
  */
@@ -107,9 +177,9 @@ function addevent() {
     var bufferName = a[2] ? a[2].toString() : "";
 
     // Construct filepath from sample number
-    // Default pattern: WuhanChina-0001.wav through WuhanChina-0128.wav (corpus_china.json)
+    // Default pattern: WuhanChina-0000.wav through WuhanChina-0127.wav (corpus_china.json)
     // Users should set corpuspath before recording to match their corpus location
-    var paddedNum = ("0000" + (sampleNum + 1)).slice(-4);  // Pad to 4 digits, samples are 1-indexed
+    var paddedNum = ("0000" + sampleNum).slice(-4);  // Pad to 4 digits, samples are 1-indexed
     var filename = "WuhanChina-" + paddedNum + ".wav";
 
     // Use user-specified corpusPath, or warn if not set
@@ -118,13 +188,17 @@ function addevent() {
         post("rpp_writer_multitrack: WARNING - No corpus path set! Use 'corpuspath /path/to/corpus/' before recording.\n");
         basePath = "CORPUS_PATH_NOT_SET/";
     }
+    // Ensure basePath ends with a slash to avoid filename concatenation issues
+    if (basePath.charAt(basePath.length - 1) !== "/") {
+        basePath = basePath + "/";
+    }
     var fullPath = basePath + filename;
 
     var evt = {
         time: cumulativeTime,  // Absolute position on timeline
         sample_num: sampleNum,
         start: 0.0,           // We don't have SOFFS data from dk.corpusmatch
-        length: 0.5,          // Default length - could be improved later
+        length: 2.0,           // 2 seconds - user can extend or disable loop source
         volume: 1.0,          // Default volume
         playrate: 1.0,        // Default playback rate
         filepath: fullPath    // Constructed full path
@@ -240,6 +314,7 @@ function write(filepath) {
             f.writestring("      FADEIN 1 0.000100 0.0\n");
             f.writestring("      FADEOUT 1 0.000100 0.0\n");
             f.writestring("      PLAYRATE " + e.playrate.toFixed(6) + " 0 0 -1\n");
+            f.writestring("      LOOP 0 0\n");  // Disable looping by default
             f.writestring("      <SOURCE WAVE\n");
             f.writestring('        FILE "' + e.filepath + '"\n');
             f.writestring("      >\n");

@@ -1,0 +1,629 @@
+<REAPER_PROJECT 0.1 "6.11/x64" 1591355987
+  <TRACK
+   NAME "Data Knot Output"
+     <ITEM
+      POSITION  0.000000
+      NAME sample_1
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "test.wav"
+      >
+     >
+     <ITEM
+      POSITION  1.000000
+      NAME sample_2
+      LENGTH 0.300000
+      SOFFS 0.100000
+      VOLPAN 0.800000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.200000 0 0 -1
+      <SOURCE WAVE
+        FILE "test.wav"
+      >
+     >
+     <ITEM
+      POSITION  2.000000
+      NAME sample_3
+      LENGTH 0.600000
+      SOFFS 0.200000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 0.900000 0 0 -1
+      <SOURCE WAVE
+        FILE "test.wav"
+      >
+     >
+     <ITEM
+      POSITION  35.975011
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  36.363129
+      NAME sample_63
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0064.wav"
+      >
+     >
+     <ITEM
+      POSITION  36.670998
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  36.884966
+      NAME sample_69
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0070.wav"
+      >
+     >
+     <ITEM
+      POSITION  37.184807
+      NAME sample_13
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0014.wav"
+      >
+     >
+     <ITEM
+      POSITION  37.372517
+      NAME sample_68
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0069.wav"
+      >
+     >
+     <ITEM
+      POSITION  37.637302
+      NAME sample_63
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0064.wav"
+      >
+     >
+     <ITEM
+      POSITION  38.050363
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  38.130113
+      NAME sample_13
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0014.wav"
+      >
+     >
+     <ITEM
+      POSITION  38.360907
+      NAME sample_128
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0129.wav"
+      >
+     >
+     <ITEM
+      POSITION  38.427370
+      NAME sample_61
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0062.wav"
+      >
+     >
+     <ITEM
+      POSITION  38.630295
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  38.928163
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  39.007755
+      NAME sample_68
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0069.wav"
+      >
+     >
+     <ITEM
+      POSITION  39.243197
+      NAME sample_13
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0014.wav"
+      >
+     >
+     <ITEM
+      POSITION  39.414036
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  39.708526
+      NAME sample_63
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0064.wav"
+      >
+     >
+     <ITEM
+      POSITION  40.135215
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  40.430544
+      NAME sample_68
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0069.wav"
+      >
+     >
+     <ITEM
+      POSITION  40.771224
+      NAME sample_25
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0026.wav"
+      >
+     >
+     <ITEM
+      POSITION  41.012290
+      NAME sample_63
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0064.wav"
+      >
+     >
+     <ITEM
+      POSITION  41.193832
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  41.545941
+      NAME sample_68
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0069.wav"
+      >
+     >
+     <ITEM
+      POSITION  41.785669
+      NAME sample_69
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0070.wav"
+      >
+     >
+     <ITEM
+      POSITION  41.911973
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  41.964785
+      NAME sample_27
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0028.wav"
+      >
+     >
+     <ITEM
+      POSITION  42.177052
+      NAME sample_69
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0070.wav"
+      >
+     >
+     <ITEM
+      POSITION  42.409138
+      NAME sample_68
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0069.wav"
+      >
+     >
+     <ITEM
+      POSITION  129.631519
+      NAME sample_128
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0129.wav"
+      >
+     >
+     <ITEM
+      POSITION  130.019637
+      NAME sample_63
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0064.wav"
+      >
+     >
+     <ITEM
+      POSITION  130.327506
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  130.541474
+      NAME sample_13
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0014.wav"
+      >
+     >
+     <ITEM
+      POSITION  130.841315
+      NAME sample_13
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0014.wav"
+      >
+     >
+     <ITEM
+      POSITION  131.029025
+      NAME sample_68
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0069.wav"
+      >
+     >
+     <ITEM
+      POSITION  131.293810
+      NAME sample_63
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0064.wav"
+      >
+     >
+     <ITEM
+      POSITION  131.706871
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  131.786621
+      NAME sample_13
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0014.wav"
+      >
+     >
+     <ITEM
+      POSITION  132.017415
+      NAME sample_126
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0127.wav"
+      >
+     >
+     <ITEM
+      POSITION  132.083878
+      NAME sample_61
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0062.wav"
+      >
+     >
+     <ITEM
+      POSITION  132.286803
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  132.584671
+      NAME sample_124
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0125.wav"
+      >
+     >
+     <ITEM
+      POSITION  132.664263
+      NAME sample_68
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0069.wav"
+      >
+     >
+     <ITEM
+      POSITION  132.899705
+      NAME sample_13
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0014.wav"
+      >
+     >
+     <ITEM
+      POSITION  133.070544
+      NAME sample_5
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0006.wav"
+      >
+     >
+     <ITEM
+      POSITION  133.365034
+      NAME sample_63
+      LENGTH 0.500000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      <SOURCE WAVE
+        FILE "~/Documents/MaxWuhanChina-0064.wav"
+      >
+     >
+  >
+>

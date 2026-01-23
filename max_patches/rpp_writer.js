@@ -126,6 +126,10 @@ function addevent() {
         post("rpp_writer: WARNING - No corpus path set! Use 'corpuspath /path/to/corpus/' before recording.\n");
         basePath = "CORPUS_PATH_NOT_SET/";
     }
+    // Ensure basePath ends with a slash to avoid filename concatenation issues
+    if (basePath.charAt(basePath.length - 1) !== "/") {
+        basePath = basePath + "/";
+    }
     var fullPath = basePath + filename;
 
     var evt = {
