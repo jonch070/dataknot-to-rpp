@@ -73,8 +73,8 @@ function match() {
     }
 
     var bufferName = a[1] ? a[1].toString() : "";
+    var eventVolume = a[2] ? parseFloat(a[2]) : 1.0;  // Volume from Max, default to 1.0
 
-    // Calculate time since recording started
     var currentTime = new Date().getTime();
     var timeSinceStart = (currentTime - startTime) / 1000.0;  // Convert to seconds
 
@@ -97,13 +97,13 @@ function match() {
         sample_num: sampleNum,
         start: 0.0,
         length: 2.0,
-        volume: 1.0,
+        volume: eventVolume,
         playrate: 1.0,
         filepath: fullPath
     };
 
     events.push(evt);
-    post("rpp_writer_multitrack: Event [" + events.length + "]: time=" + evt.time.toFixed(3) + "s, sample=" + sampleNum + " -> " + filename + "\n");
+    post("rpp_writer_multitrack: Event [" + events.length + "]: time=" + evt.time.toFixed(3) + "s, sample=" + sampleNum + ", vol=" + evt.volume.toFixed(2) + " -> " + filename + "\n");
     outlet(0, "event_added", events.length);
 }
 

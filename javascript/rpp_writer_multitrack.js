@@ -46,8 +46,8 @@ function bang() {
 
 /**
  * Direct handler for dk.corpusmatch output
- * Usage: match <sample_index> <buffer_name>
- * This takes the raw output from dk.corpusmatch and records it with timing from internal clock
+ * This takes raw output from dk.corpusmatch and records it with timing from internal clock
+ * Usage: corpusmatch <sample_index> <buffer_name> [volume]
  */
 var lastMatchTime = 0;
 function match() {
@@ -73,6 +73,7 @@ function match() {
     }
 
     var bufferName = a[1] ? a[1].toString() : "";
+    var eventVolume = a[2] ? parseFloat(a[2]) : 1.0;  // Volume from Max, default to 1.0
 
     // Calculate time since recording started
     var currentTime = new Date().getTime();
@@ -97,13 +98,13 @@ function match() {
         sample_num: sampleNum,
         start: 0.0,
         length: 0.5,
-        volume: 1.0,
+        volume: eventVolume,
         playrate: 1.0,
         filepath: fullPath
     };
 
     events.push(evt);
-    post("rpp_writer_multitrack: Event [" + events.length + "]: time=" + evt.time.toFixed(3) + "s, sample=" + sampleNum + " -> " + filename + "\n");
+    post("rpp_writer_multitrack: Event [" + events.length + "]: time=" + evt.time.toFixed(3) + "s, sample=" + sampleNum + ", vol=" + evt.volume.toFixed(2) + " -> " + filename + "\n");
     outlet(0, "event_added", events.length);
 }
 

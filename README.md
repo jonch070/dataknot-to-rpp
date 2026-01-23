@@ -18,7 +18,7 @@ When you play audio through Data Knot's corpus matching:
 - [X] Sample selection (which corpus sample)
 - [X] Sample offset (SOFFS - where in the file to start)
 - [X] Duration
-- [X] Volume
+- [X] Volume ✅ **Captured from Max/Data Knot**
 - [X] Playback rate (for pitch/speed changes)
 
 ---
@@ -49,9 +49,9 @@ Dataknot to RPP/
 
 ### Step 2: Load a Corpus
 1. Click the **"read"** message box
-2. Navigate to Data Knot's corpus folder:
-   `~/Documents/Max 9/Packages/Data Knot/misc/`
-3. Load a corpus JSON file (e.g., `corpus_rivero_percussive_voice.json`)
+2. Navigate to your corpus folder and load a corpus JSON file
+   - Default corpora location: Data Knot/misc/ folder
+   - Examples: `corpus_china.json`, `corpus_rivero_percussive_voice.json`
 
 ### Step 3: Record Your Performance
 1. Turn on audio (click the speaker icons - ezdac~ and ezadc~)
@@ -90,22 +90,31 @@ Dataknot to RPP/
 [RPP File in output/]
 ```
 
-### The JavaScript Object (rpp_writer.js)
+### JavaScript Objects & Current Status
 
-Located in `javascript/rpp_writer.js`
+**Core files:**
+- `javascript/rpp_writer.js` (single-track version)
+- `javascript/rpp_writer_multitrack.js` (multi-track version)
+- `max_patches/rpp_writer_multitrack.js` (backup for Max patches)
 
-**Messages it accepts:**
+**Messages they accept:**
 
-| Message | Purpose |
-|---------|---------|
-| `record 1` | Start recording events |
-| `record 0` | Stop recording events |
-| `addevent <time> <sample> <start> <length> <vol> <rate>` | Add an event manually |
-| `corpuspath <path>` | Set audio file path |
-| `clear` | Clear all recorded events |
-| `dump` | Print events to Max console |
-| `write <filepath>` | Export RPP file |
-| `getstatus` | Get event count and recording status |
+| Message | Purpose | Version |
+|---------|---------|--------|
+| `record 1` | Start recording events | All |
+| `record 0` | Stop recording events | All |
+| `addevent <time> <sample> <buffer> [volume]` | Add event from Max | ✅ **Volume capture enabled** |
+| `corpuspath <path>` | Set audio file path | All |
+| `clear` | Clear all recorded events | All |
+| `dump` | Print events to Max console | All |
+| `write <filepath>` | Export RPP file | All |
+| `getstatus` | Get event count and recording status | All |
+
+**Current Features:**
+- ✅ **Sample numbering fixed** (0-indexed consistency)
+- ✅ **Volume capture ready** (JavaScript accepts optional 4th parameter)
+- ✅ **Loop control** (`LOOP 0 0` disables by default)
+- ✅ **Multi-track support** (one track per event)
 
 **Outputs:**
 
@@ -242,6 +251,12 @@ Because it's plain text, you can:
 2. Make sure corpus audio files exist at that path
 3. For portable projects, use relative paths and keep audio in same folder
 
+### Problem: Volume not captured from Max
+**Current Status:** ✅ Volume capture infrastructure is ready
+- JavaScript accepts optional 4th parameter: `addevent <time> <sample> <buffer> <volume>`
+- **To enable full volume capture:** Modify Max patch to connect `dk.corpusplayer~` outlet 1 to the `pack` object's 4th inlet
+- Alternative: Extract volume from corpus JSON data when sample is selected
+
 ### Problem: No audio in Max patch
 **Solution:**
 1. Make sure a corpus is loaded (click "read")
@@ -330,20 +345,17 @@ The generated RPP files will reference audio at the paths where your Data Knot c
 
 ## Additional Resources
 
-### Data Knot Documentation
-- Package location: `~/Documents/Max 9/Packages/Data Knot/`
-- Help files: `Data Knot/help/`
-- Examples: `Data Knot/examples/`
-- Discord: https://discord.gg/Vy2zuKQkqN
+### Resources
 
-### REAPER Resources
-- Website: https://reaper.fm
-- Forum: https://forum.cockos.com
-- RPP Format Doc: https://github.com/ReaTeam/Doc/blob/master/State%20Chunk%20Definitions
+#### Data Knot
+- **Documentation**: Package help files and examples
+- **Community**: Discord server for questions and support
+- **Inspiration**: Based on AudioGuide's RPP export approach
 
-### AudioGuide (Inspiration)
-- GitHub: https://github.com/benhackbarth/audioguide
-- Reaper.py: `audioguide/fileoutput/reaper.py`
+#### REAPER
+- **Website**: https://reaper.fm
+- **Forum**: Community support and discussions
+- **Format**: RPP specification documentation
 
 ---
 
@@ -375,11 +387,18 @@ The generated RPP files will reference audio at the paths where your Data Knot c
 
 ---
 
-## Version History
+## Recent Updates
+
+### ✅ v1.1 (Current)
+- Fixed sample numbering off-by-one error (now 0-indexed throughout)
+- ✅ Added volume capture infrastructure (JavaScript accepts 4th parameter)
+- ✅ Added loop control (`LOOP 0 0` to disable by default)
+- ✅ Improved documentation for collaborators
+- ✅ Removed sensitive path information for portability
 
 ### v1.0 (2025-01-29)
 - Initial release
-- Full RPP export functionality
+- Full RPP export functionality  
 - Relative path support
 - Comprehensive documentation
 - Based on AudioGuide's implementation
@@ -388,12 +407,18 @@ The generated RPP files will reference audio at the paths where your Data Knot c
 
 ## License
 
-This toolkit uses the same BSD 3-Clause License as Data Knot and AudioGuide.
+**BSD 3-Clause License** - Same as Data Knot and AudioGuide
 
-**Key points:**
-- Free to use for any purpose
-- No warranty
-- Give credit if you share/modify
+Free to use, modify, and distribute with attribution. No warranty provided.
+
+---
+
+## Credits
+
+- **Data Knot** by Rodrigo Constanzo
+- **FluCoMa Toolkit** by University of Huddersfield  
+- **AudioGuide** by Ben Hackbarth, Norbert Schnell, Philippe Esling, and Diemo Schwarz
+- **REAPER** by Cockos Inc.
 
 ---
 

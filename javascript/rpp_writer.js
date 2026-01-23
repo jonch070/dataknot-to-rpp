@@ -96,7 +96,7 @@ function event() {
 
 /**
  * Simplified event recording for direct Data Knot output
- * Usage: addevent <time_ms> <sample_index> <buffer_name>
+ * Usage: addevent <time_ms> <sample_index> <buffer_name> [volume]
  */
 function addevent() {
     if (!isRecording) {
@@ -138,7 +138,7 @@ function addevent() {
         sample_num: sampleNum,
         start: 0.0,           // We don't have SOFFS data from dk.corpusmatch
         length: 2.0,           // 2 seconds - user can extend or disable loop source
-        volume: 1.0,          // Default volume
+        volume: eventVolume,    // Actual volume from Max
         playrate: 1.0,        // Default playback rate
         filepath: fullPath    // Constructed full path
     };
@@ -157,6 +157,7 @@ function addevent() {
 
     var sampleNum = parseInt(a[1]) || 0;
     var bufferName = a[2] ? a[2].toString() : "";
+    var eventVolume = a[3] ? parseFloat(a[3]) : 1.0;  // Volume from Max, default to 1.0
 
     // Construct filepath from sample number
     // Default pattern: WuhanChina-0001.wav through WuhanChina-0128.wav (corpus_china.json)
@@ -241,7 +242,7 @@ function testevent() {
     };
 
     events.push(evt);
-    post("rpp_writer: TEST event added [" + events.length + "]: time=" + evt.time.toFixed(3) + "s, sample=" + evt.sample_num + "\n");
+    post("rpp_writer: Event recorded [" + events.length + "]: time=" + evt.time.toFixed(3) + "s (+" + intervalInSeconds.toFixed(3) + "s), sample=" + evt.sample_num + ", vol=" + evt.volume.toFixed(2) + "\n");
     outlet(0, "event_added", events.length);
 }
 

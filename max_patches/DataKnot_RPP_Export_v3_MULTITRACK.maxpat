@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 713.0, 277.0, 1200.0, 850.0 ],
+        "rect": [ 206.0, 62.0, 1200.0, 804.0 ],
         "boxes": [
             {
                 "box": {
@@ -145,7 +145,7 @@
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 212.0, 384.0, 104.0, 22.0 ],
+                    "patching_rect": [ 143.0, 438.0, 104.0, 22.0 ],
                     "text": "print corpusmatch"
                 }
             },
@@ -178,7 +178,7 @@
                     "numinlets": 1,
                     "numoutlets": 2,
                     "outlettype": [ "int", "" ],
-                    "patching_rect": [ 300.0, 389.0, 64.0, 22.0 ],
+                    "patching_rect": [ 186.0, 523.0, 63.0, 22.0 ],
                     "text": "unpack i s"
                 }
             },
@@ -186,11 +186,11 @@
                 "box": {
                     "id": "obj-33",
                     "maxclass": "newobj",
-                    "numinlets": 3,
+                    "numinlets": 4,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 62.0, 720.0, 62.0, 22.0 ],
-                    "text": "pack f i s"
+                    "patching_rect": [ 62.0, 720.0, 63.0, 22.0 ],
+                    "text": "pack f i s f"
                 }
             },
             {
@@ -200,8 +200,8 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 62.0, 750.0, 108.0, 22.0 ],
-                    "text": "addevent $1 $2 $3"
+                    "patching_rect": [ 62.0, 750.0, 125.0, 22.0 ],
+                    "text": "addevent $1 $2 $3 $4"
                 }
             },
             {
@@ -211,7 +211,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 182.0, 750.0, 503.0, 22.0 ],
+                    "patching_rect": [ 231.0, 747.0, 503.0, 22.0 ],
                     "text": "corpuspath ~/Documents/Max 9/Packages/Data Knot/media/Corpora/Wuhan China Samples/"
                 }
             },
@@ -227,7 +227,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 203.0, 360.0, 95.0, 42.0 ],
+                    "patching_rect": [ 200.0, 364.0, 95.0, 42.0 ],
                     "text": "outputs a corpus index and buffer name"
                 }
             },
@@ -238,7 +238,7 @@
                     "numinlets": 1,
                     "numoutlets": 2,
                     "outlettype": [ "signal", "signal" ],
-                    "patching_rect": [ 300.0, 399.0, 100.0, 22.0 ],
+                    "patching_rect": [ 322.0, 399.0, 100.0, 22.0 ],
                     "text": "dk.corpusplayer~"
                 }
             },
@@ -249,7 +249,7 @@
                     "maxclass": "ezdac~",
                     "numinlets": 2,
                     "numoutlets": 0,
-                    "patching_rect": [ 300.0, 443.0, 45.0, 45.0 ]
+                    "patching_rect": [ 335.0, 453.0, 45.0, 45.0 ]
                 }
             },
             {
@@ -648,7 +648,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-20", 0 ],
-                    "midpoints": [ 191.5, 807.0, 411.5, 807.0 ],
+                    "midpoints": [ 240.5, 807.0, 411.5, 807.0 ],
                     "source": [ "obj-108", 0 ]
                 }
             },
@@ -781,7 +781,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-98p", 0 ],
-                    "midpoints": [ 712.5, 648.8561277664761, 285.5, 648.8561277664761, 285.5, 393.6104111628434, 309.5, 393.6104111628434 ],
+                    "midpoints": [ 712.5, 648.8561277664761, 285.5, 648.8561277664761, 285.5, 393.6104111628434, 331.5, 393.6104111628434 ],
                     "order": 0,
                     "source": [ "obj-8", 0 ]
                 }
@@ -829,14 +829,6 @@
             "obj-14": [ "mc.live.gain~", "mc.live.gain~", 0 ],
             "obj-56": [ "toggle[1]", "toggle", 0 ],
             "obj-98::obj-43": [ "live.gain~[1]", "live.gain~[1]", 0 ],
-            "parameterbanks": {
-                "0": {
-                    "index": 0,
-                    "name": "",
-                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
-                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
-                }
-            },
             "inherited_shortname": 1
         },
         "autosave": 0,

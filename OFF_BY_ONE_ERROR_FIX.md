@@ -65,11 +65,16 @@ cp max_patches/rpp_writer_multitrack.js.backup max_patches/rpp_writer_multitrack
 3. **Volume Capture**: Currently fixed at 1.0 (full volume) - not captured from Max
 
 ## Known Issues & Future Features
-### Volume Capture
-- Current volume is hardcoded to `1.0` (0dB) in RPP files
-- Data Knot's actual volume processing in Max is NOT being captured
-- **Future Feature**: Modify Max patch to extract volume from `dk.corpusplayer~` and pass to JavaScript
-- **Alternative**: Use Data Knot objects that output volume alongside sample matching
+### Volume Capture (FULLY IMPLEMENTED)
+- ✅ **JavaScript Ready**: All versions accept optional 4th parameter for volume
+- ✅ **Max Patch Updated**: `dk.corpusplayer~` outlet 1 connected to capture actual volume
+- ✅ **Usage**: `addevent <time_ms> <sample_index> <buffer_name> <volume>`
+- ✅ **Default Volume**: 1.0 if not provided (full volume)
+- ✅ **RPP Output**: `VOLPAN <volume> 0.0 1.0 -1.0` matches actual Max playback
+
+**Max Patch Connections Added:**
+- `dk.corpusplayer~` outlet 1 → `pack f i s f` inlet 2 (volume parameter)
+- Updated message: `addevent $1 $2 $3 $4` (includes volume as 4th parameter)
 
 ### Item Length Optimization
 - Current approach uses fixed 2.0s length + `LOOP 0 0` to prevent looping
