@@ -389,10 +389,19 @@ The generated RPP files will reference audio at the paths where your Data Knot c
 
 ## Recent Updates
 
-### ✅ v1.1 (Current)
+### v1.2 (Current - Discord User Feedback Integration)
+- ✅ **Synchronized multitrack version** with single-track version
+- ✅ **Both versions now have:**
+  - 0-indexed sample numbering (fixed off-by-one error)
+  - Volume capture support (`addevent <time> <sample> <buffer> <volume>`)
+  - Loop control (`LOOP 0 0`) to prevent unwanted looping
+- ✅ **Documentation updated** with collaborator-friendly troubleshooting
+- ✅ **Resolved duplicate function confusion** - both versions now consistent
+
+### v1.1 (Discord User Volume Discussion)
 - Fixed sample numbering off-by-one error (now 0-indexed throughout)
 - ✅ Added volume capture infrastructure (JavaScript accepts 4th parameter)
-- ✅ Added loop control (`LOOP 0 0` to disable by default)
+- ✅ Added loop control (`LOOP 0 0`) to disable by default
 - ✅ Improved documentation for collaborators
 - ✅ Removed sensitive path information for portability
 

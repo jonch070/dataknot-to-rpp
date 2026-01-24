@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 206.0, 62.0, 1200.0, 804.0 ],
+        "rect": [ 601.0, 72.0, 1200.0, 804.0 ],
         "boxes": [
             {
                 "box": {
@@ -814,6 +814,13 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-33", 3 ],
+                    "order": 1,
+                    "source": [ "obj-98p", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-99", 1 ],
                     "source": [ "obj-98p", 1 ]
                 }
@@ -821,6 +828,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-99", 0 ],
+                    "order": 0,
                     "source": [ "obj-98p", 0 ]
                 }
             }
@@ -829,6 +837,14 @@
             "obj-14": [ "mc.live.gain~", "mc.live.gain~", 0 ],
             "obj-56": [ "toggle[1]", "toggle", 0 ],
             "obj-98::obj-43": [ "live.gain~[1]", "live.gain~[1]", 0 ],
+            "parameterbanks": {
+                "0": {
+                    "index": 0,
+                    "name": "",
+                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
+                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+                }
+            },
             "inherited_shortname": 1
         },
         "autosave": 0,

@@ -80,7 +80,7 @@ function match() {
     var timeSinceStart = (currentTime - startTime) / 1000.0;  // Convert to seconds
 
     // Construct filepath from sample number
-    var paddedNum = ("0000" + (sampleNum + 1)).slice(-4);
+    var paddedNum = ("0000" + sampleNum).slice(-4);
     var filename = "WuhanChina-" + paddedNum + ".wav";
 
     var basePath = corpusPath;
@@ -179,7 +179,7 @@ function addevent() {
 
     // Construct filepath from sample number
     // Default pattern: WuhanChina-0000.wav through WuhanChina-0127.wav (corpus_china.json)
-    // Users should set corpuspath before recording to match their corpus location
+    // Users should set corpuspath before recording to match their corpus location (updated)
     var paddedNum = ("0000" + sampleNum).slice(-4);  // Pad to 4 digits, samples are 1-indexed
     var filename = "WuhanChina-" + paddedNum + ".wav";
 

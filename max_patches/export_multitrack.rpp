@@ -1,8 +1,25 @@
 <REAPER_PROJECT 0.1 "6.11/x64" 1591355987
   <TRACK
-   NAME "Event 1 - Sample 56"
+   NAME "Event 1 - Sample 80"
      <ITEM
-      POSITION  9.265626
+      POSITION  1.870342
+      NAME sample_80
+      LENGTH 2.000000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      LOOP 0 0
+      <SOURCE WAVE
+        FILE "~/Documents/Max/WuhanChina-0080.wav"
+      >
+     >
+  >
+  <TRACK
+   NAME "Event 2 - Sample 56"
+     <ITEM
+      POSITION  1.979564
       NAME sample_56
       LENGTH 2.000000
       SOFFS 0.000000
@@ -17,9 +34,9 @@
      >
   >
   <TRACK
-   NAME "Event 2 - Sample 112"
+   NAME "Event 3 - Sample 112"
      <ITEM
-      POSITION  9.454545
+      POSITION  2.130313
       NAME sample_112
       LENGTH 2.000000
       SOFFS 0.000000
@@ -34,9 +51,9 @@
      >
   >
   <TRACK
-   NAME "Event 3 - Sample 50"
+   NAME "Event 4 - Sample 50"
      <ITEM
-      POSITION  9.596051
+      POSITION  2.368272
       NAME sample_50
       LENGTH 2.000000
       SOFFS 0.000000
@@ -51,9 +68,9 @@
      >
   >
   <TRACK
-   NAME "Event 4 - Sample 41"
+   NAME "Event 5 - Sample 41"
      <ITEM
-      POSITION  9.626822
+      POSITION  2.399043
       NAME sample_41
       LENGTH 2.000000
       SOFFS 0.000000
@@ -68,9 +85,9 @@
      >
   >
   <TRACK
-   NAME "Event 5 - Sample 56"
+   NAME "Event 6 - Sample 56"
      <ITEM
-      POSITION  9.887366
+      POSITION  2.659587
       NAME sample_56
       LENGTH 2.000000
       SOFFS 0.000000
@@ -85,9 +102,9 @@
      >
   >
   <TRACK
-   NAME "Event 6 - Sample 81"
+   NAME "Event 7 - Sample 81"
      <ITEM
-      POSITION  10.067502
+      POSITION  2.839723
       NAME sample_81
       LENGTH 2.000000
       SOFFS 0.000000
@@ -102,9 +119,9 @@
      >
   >
   <TRACK
-   NAME "Event 7 - Sample 50"
+   NAME "Event 8 - Sample 50"
      <ITEM
-      POSITION  10.247593
+      POSITION  3.019814
       NAME sample_50
       LENGTH 2.000000
       SOFFS 0.000000
@@ -119,9 +136,9 @@
      >
   >
   <TRACK
-   NAME "Event 8 - Sample 124"
+   NAME "Event 9 - Sample 124"
      <ITEM
-      POSITION  10.445167
+      POSITION  3.217387
       NAME sample_124
       LENGTH 2.000000
       SOFFS 0.000000
@@ -136,9 +153,9 @@
      >
   >
   <TRACK
-   NAME "Event 9 - Sample 56"
+   NAME "Event 10 - Sample 56"
      <ITEM
-      POSITION  10.706935
+      POSITION  3.479156
       NAME sample_56
       LENGTH 2.000000
       SOFFS 0.000000
@@ -153,9 +170,9 @@
      >
   >
   <TRACK
-   NAME "Event 10 - Sample 50"
+   NAME "Event 11 - Sample 50"
      <ITEM
-      POSITION  10.841425
+      POSITION  3.613646
       NAME sample_50
       LENGTH 2.000000
       SOFFS 0.000000
@@ -170,9 +187,9 @@
      >
   >
   <TRACK
-   NAME "Event 11 - Sample 112"
+   NAME "Event 12 - Sample 112"
      <ITEM
-      POSITION  10.908160
+      POSITION  3.680381
       NAME sample_112
       LENGTH 2.000000
       SOFFS 0.000000
@@ -187,9 +204,9 @@
      >
   >
   <TRACK
-   NAME "Event 12 - Sample 34"
+   NAME "Event 13 - Sample 34"
      <ITEM
-      POSITION  11.210994
+      POSITION  3.983215
       NAME sample_34
       LENGTH 2.000000
       SOFFS 0.000000
@@ -204,9 +221,9 @@
      >
   >
   <TRACK
-   NAME "Event 13 - Sample 38"
+   NAME "Event 14 - Sample 38"
      <ITEM
-      POSITION  11.283511
+      POSITION  4.055732
       NAME sample_38
       LENGTH 2.000000
       SOFFS 0.000000
@@ -221,9 +238,9 @@
      >
   >
   <TRACK
-   NAME "Event 14 - Sample 74"
+   NAME "Event 15 - Sample 74"
      <ITEM
-      POSITION  11.643693
+      POSITION  4.415914
       NAME sample_74
       LENGTH 2.000000
       SOFFS 0.000000
@@ -238,9 +255,9 @@
      >
   >
   <TRACK
-   NAME "Event 15 - Sample 39"
+   NAME "Event 16 - Sample 39"
      <ITEM
-      POSITION  11.815371
+      POSITION  4.587592
       NAME sample_39
       LENGTH 2.000000
       SOFFS 0.000000
@@ -255,9 +272,9 @@
      >
   >
   <TRACK
-   NAME "Event 16 - Sample 43"
+   NAME "Event 17 - Sample 43"
      <ITEM
-      POSITION  11.966119
+      POSITION  4.738340
       NAME sample_43
       LENGTH 2.000000
       SOFFS 0.000000
@@ -272,9 +289,9 @@
      >
   >
   <TRACK
-   NAME "Event 17 - Sample 56"
+   NAME "Event 18 - Sample 56"
      <ITEM
-      POSITION  12.234056
+      POSITION  5.006276
       NAME sample_56
       LENGTH 2.000000
       SOFFS 0.000000
@@ -289,9 +306,9 @@
      >
   >
   <TRACK
-   NAME "Event 18 - Sample 112"
+   NAME "Event 19 - Sample 112"
      <ITEM
-      POSITION  12.385892
+      POSITION  5.158113
       NAME sample_112
       LENGTH 2.000000
       SOFFS 0.000000
@@ -306,9 +323,9 @@
      >
   >
   <TRACK
-   NAME "Event 19 - Sample 74"
+   NAME "Event 20 - Sample 74"
      <ITEM
-      POSITION  12.508749
+      POSITION  5.280970
       NAME sample_74
       LENGTH 2.000000
       SOFFS 0.000000
@@ -323,10 +340,10 @@
      >
   >
   <TRACK
-   NAME "Event 20 - Sample 6"
+   NAME "Event 21 - Sample 78"
      <ITEM
-      POSITION  12.547978
-      NAME sample_6
+      POSITION  5.320199
+      NAME sample_78
       LENGTH 2.000000
       SOFFS 0.000000
       VOLPAN 1.000000 0.0 1.0 -1.0
@@ -335,15 +352,15 @@
       PLAYRATE 1.000000 0 0 -1
       LOOP 0 0
       <SOURCE WAVE
-        FILE "~/Documents/Max/WuhanChina-0006.wav"
+        FILE "~/Documents/Max/WuhanChina-0078.wav"
       >
      >
   >
   <TRACK
-   NAME "Event 21 - Sample 6"
+   NAME "Event 22 - Sample 78"
      <ITEM
-      POSITION  12.586663
-      NAME sample_6
+      POSITION  5.358884
+      NAME sample_78
       LENGTH 2.000000
       SOFFS 0.000000
       VOLPAN 1.000000 0.0 1.0 -1.0
@@ -352,14 +369,14 @@
       PLAYRATE 1.000000 0 0 -1
       LOOP 0 0
       <SOURCE WAVE
-        FILE "~/Documents/Max/WuhanChina-0006.wav"
+        FILE "~/Documents/Max/WuhanChina-0078.wav"
       >
      >
   >
   <TRACK
-   NAME "Event 22 - Sample 123"
+   NAME "Event 23 - Sample 123"
      <ITEM
-      POSITION  12.623489
+      POSITION  5.395709
       NAME sample_123
       LENGTH 2.000000
       SOFFS 0.000000
@@ -374,9 +391,9 @@
      >
   >
   <TRACK
-   NAME "Event 23 - Sample 74"
+   NAME "Event 24 - Sample 74"
      <ITEM
-      POSITION  12.654849
+      POSITION  5.427070
       NAME sample_74
       LENGTH 2.000000
       SOFFS 0.000000
@@ -391,9 +408,9 @@
      >
   >
   <TRACK
-   NAME "Event 24 - Sample 83"
+   NAME "Event 25 - Sample 83"
      <ITEM
-      POSITION  12.690518
+      POSITION  5.462739
       NAME sample_83
       LENGTH 2.000000
       SOFFS 0.000000
@@ -408,9 +425,9 @@
      >
   >
   <TRACK
-   NAME "Event 25 - Sample 74"
+   NAME "Event 26 - Sample 74"
      <ITEM
-      POSITION  12.722695
+      POSITION  5.494916
       NAME sample_74
       LENGTH 2.000000
       SOFFS 0.000000
@@ -421,30 +438,13 @@
       LOOP 0 0
       <SOURCE WAVE
         FILE "~/Documents/Max/WuhanChina-0074.wav"
-      >
-     >
-  >
-  <TRACK
-   NAME "Event 26 - Sample 42"
-     <ITEM
-      POSITION  12.756550
-      NAME sample_42
-      LENGTH 2.000000
-      SOFFS 0.000000
-      VOLPAN 1.000000 0.0 1.0 -1.0
-      FADEIN 1 0.000100 0.0
-      FADEOUT 1 0.000100 0.0
-      PLAYRATE 1.000000 0 0 -1
-      LOOP 0 0
-      <SOURCE WAVE
-        FILE "~/Documents/Max/WuhanChina-0042.wav"
       >
      >
   >
   <TRACK
    NAME "Event 27 - Sample 74"
      <ITEM
-      POSITION  12.790541
+      POSITION  5.528771
       NAME sample_74
       LENGTH 2.000000
       SOFFS 0.000000
@@ -459,9 +459,60 @@
      >
   >
   <TRACK
-   NAME "Event 28 - Sample 35"
+   NAME "Event 28 - Sample 78"
      <ITEM
-      POSITION  12.826051
+      POSITION  5.562762
+      NAME sample_78
+      LENGTH 2.000000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      LOOP 0 0
+      <SOURCE WAVE
+        FILE "~/Documents/Max/WuhanChina-0078.wav"
+      >
+     >
+  >
+  <TRACK
+   NAME "Event 29 - Sample 74"
+     <ITEM
+      POSITION  5.598272
+      NAME sample_74
+      LENGTH 2.000000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      LOOP 0 0
+      <SOURCE WAVE
+        FILE "~/Documents/Max/WuhanChina-0074.wav"
+      >
+     >
+  >
+  <TRACK
+   NAME "Event 30 - Sample 83"
+     <ITEM
+      POSITION  5.633895
+      NAME sample_83
+      LENGTH 2.000000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      LOOP 0 0
+      <SOURCE WAVE
+        FILE "~/Documents/Max/WuhanChina-0083.wav"
+      >
+     >
+  >
+  <TRACK
+   NAME "Event 31 - Sample 35"
+     <ITEM
+      POSITION  5.670721
       NAME sample_35
       LENGTH 2.000000
       SOFFS 0.000000
@@ -476,10 +527,10 @@
      >
   >
   <TRACK
-   NAME "Event 29 - Sample 83"
+   NAME "Event 32 - Sample 35"
      <ITEM
-      POSITION  12.861675
-      NAME sample_83
+      POSITION  5.706798
+      NAME sample_35
       LENGTH 2.000000
       SOFFS 0.000000
       VOLPAN 1.000000 0.0 1.0 -1.0
@@ -488,82 +539,14 @@
       PLAYRATE 1.000000 0 0 -1
       LOOP 0 0
       <SOURCE WAVE
-        FILE "~/Documents/Max/WuhanChina-0083.wav"
+        FILE "~/Documents/Max/WuhanChina-0035.wav"
       >
      >
   >
   <TRACK
-   NAME "Event 30 - Sample 78"
+   NAME "Event 33 - Sample 42"
      <ITEM
-      POSITION  12.898500
-      NAME sample_78
-      LENGTH 2.000000
-      SOFFS 0.000000
-      VOLPAN 1.000000 0.0 1.0 -1.0
-      FADEIN 1 0.000100 0.0
-      FADEOUT 1 0.000100 0.0
-      PLAYRATE 1.000000 0 0 -1
-      LOOP 0 0
-      <SOURCE WAVE
-        FILE "~/Documents/Max/WuhanChina-0078.wav"
-      >
-     >
-  >
-  <TRACK
-   NAME "Event 31 - Sample 78"
-     <ITEM
-      POSITION  12.934577
-      NAME sample_78
-      LENGTH 2.000000
-      SOFFS 0.000000
-      VOLPAN 1.000000 0.0 1.0 -1.0
-      FADEIN 1 0.000100 0.0
-      FADEOUT 1 0.000100 0.0
-      PLAYRATE 1.000000 0 0 -1
-      LOOP 0 0
-      <SOURCE WAVE
-        FILE "~/Documents/Max/WuhanChina-0078.wav"
-      >
-     >
-  >
-  <TRACK
-   NAME "Event 32 - Sample 83"
-     <ITEM
-      POSITION  12.971380
-      NAME sample_83
-      LENGTH 2.000000
-      SOFFS 0.000000
-      VOLPAN 1.000000 0.0 1.0 -1.0
-      FADEIN 1 0.000100 0.0
-      FADEOUT 1 0.000100 0.0
-      PLAYRATE 1.000000 0 0 -1
-      LOOP 0 0
-      <SOURCE WAVE
-        FILE "~/Documents/Max/WuhanChina-0083.wav"
-      >
-     >
-  >
-  <TRACK
-   NAME "Event 33 - Sample 81"
-     <ITEM
-      POSITION  13.009997
-      NAME sample_81
-      LENGTH 2.000000
-      SOFFS 0.000000
-      VOLPAN 1.000000 0.0 1.0 -1.0
-      FADEIN 1 0.000100 0.0
-      FADEOUT 1 0.000100 0.0
-      PLAYRATE 1.000000 0 0 -1
-      LOOP 0 0
-      <SOURCE WAVE
-        FILE "~/Documents/Max/WuhanChina-0081.wav"
-      >
-     >
-  >
-  <TRACK
-   NAME "Event 34 - Sample 42"
-     <ITEM
-      POSITION  13.046006
+      POSITION  5.743601
       NAME sample_42
       LENGTH 2.000000
       SOFFS 0.000000
@@ -578,10 +561,10 @@
      >
   >
   <TRACK
-   NAME "Event 35 - Sample 81"
+   NAME "Event 34 - Sample 78"
      <ITEM
-      POSITION  13.083103
-      NAME sample_81
+      POSITION  5.782217
+      NAME sample_78
       LENGTH 2.000000
       SOFFS 0.000000
       VOLPAN 1.000000 0.0 1.0 -1.0
@@ -590,14 +573,48 @@
       PLAYRATE 1.000000 0 0 -1
       LOOP 0 0
       <SOURCE WAVE
-        FILE "~/Documents/Max/WuhanChina-0081.wav"
+        FILE "~/Documents/Max/WuhanChina-0078.wav"
       >
      >
   >
   <TRACK
-   NAME "Event 36 - Sample 37"
+   NAME "Event 35 - Sample 14"
      <ITEM
-      POSITION  13.345121
+      POSITION  5.818226
+      NAME sample_14
+      LENGTH 2.000000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      LOOP 0 0
+      <SOURCE WAVE
+        FILE "~/Documents/Max/WuhanChina-0014.wav"
+      >
+     >
+  >
+  <TRACK
+   NAME "Event 36 - Sample 16"
+     <ITEM
+      POSITION  5.855324
+      NAME sample_16
+      LENGTH 2.000000
+      SOFFS 0.000000
+      VOLPAN 1.000000 0.0 1.0 -1.0
+      FADEIN 1 0.000100 0.0
+      FADEOUT 1 0.000100 0.0
+      PLAYRATE 1.000000 0 0 -1
+      LOOP 0 0
+      <SOURCE WAVE
+        FILE "~/Documents/Max/WuhanChina-0016.wav"
+      >
+     >
+  >
+  <TRACK
+   NAME "Event 37 - Sample 37"
+     <ITEM
+      POSITION  6.117342
       NAME sample_37
       LENGTH 2.000000
       SOFFS 0.000000
@@ -612,9 +629,9 @@
      >
   >
   <TRACK
-   NAME "Event 37 - Sample 39"
+   NAME "Event 38 - Sample 39"
      <ITEM
-      POSITION  13.457548
+      POSITION  6.229768
       NAME sample_39
       LENGTH 2.000000
       SOFFS 0.000000
@@ -628,20 +645,8 @@
       >
      >
   >
-  <TRACK
-   NAME "Event 38 - Sample 36"
-     <ITEM
-      POSITION  14.721743
-      NAME sample_36
-      LENGTH 2.000000
-      SOFFS 0.000000
-      VOLPAN 1.000000 0.0 1.0 -1.0
-      FADEIN 1 0.000100 0.0
-      FADEOUT 1 0.000100 0.0
-      PLAYRATE 1.000000 0 0 -1
-      LOOP 0 0
-      <SOURCE WAVE
-        FILE "~/Documents/Max/WuhanChina-0036.wav"
+>
+36.wav"
       >
      >
   >
